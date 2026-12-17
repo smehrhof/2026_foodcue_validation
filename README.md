@@ -2,6 +2,12 @@
 
 This repository contains R scripts used to evaluate the accuracy of AI-derived nutritional estimates and validate a database of 160 AI-generated food images using participant ratings.
 
+The complete database of 160 AI-generated food images, along with 60 non-food control images, is freely available through the University of Cambridge Apollo Repository:
+
+https://repository.cam.ac.uk/handle/1810/408784
+
+The repository provides the image stimuli, while this GitHub repository contains the corresponding validation data, nutritional estimates, and analysis code.
+
 The repository includes the two original studies and two additional follow-up analyses:
 
 1. **AI nutritional estimation:** Validation of AI-derived calorie and macronutrient estimates against reference nutritional values.
